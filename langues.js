@@ -19,13 +19,13 @@ const TRADUCTIONS = {
 "Menu": ["Menu", "Menú", "القائمة"],
 "Langue": ["Language", "Idioma", "اللغة"],
 "Retour au portfolio": ["Back to portfolio", "Volver al portafolio", "العودة إلى الملف المهني"],
-"Mohamed ZAIN, Agadir, Maroc": ["Mohamed ZAIN, Agadir, Morocco", "Mohamed ZAIN, Agadir, Marruecos", "Mohamed ZAIN، أكادير، المغرب"],
+"Mohamed ZAIN, © 2026 Maroc": ["Mohamed ZAIN, © 2026 Morocco", "Mohamed ZAIN, © 2026 Marruecos", "Mohamed ZAIN، © 2026 المغرب"],
 
 // Accueil
 "Mohamed ZAIN, étudiant PhD et ingénieur d'État": ["Mohamed ZAIN, PhD student and State Engineer", "Mohamed ZAIN, estudiante de doctorado e ingeniero de Estado", "Mohamed ZAIN، طالب دكتوراه ومهندس دولة"],
 "Étudiant PhD en blockchain et systèmes distribués à l'Université Ibn Zohr, ingénieur d'État en génie informatique, option génie logiciel. 16 ans d'expérience au sein des Forces Royales Air. Agadir, Maroc.": ["PhD student in blockchain and distributed systems at Ibn Zohr University, State Engineer in computer engineering, software engineering track. 16 years of experience in the Royal Moroccan Air Force. Agadir, Morocco.", "Estudiante de doctorado en blockchain y sistemas distribuidos en la Universidad Ibn Zohr, ingeniero de Estado en informática, especialidad en ingeniería de software. 16 años de experiencia en las Fuerzas Reales Aéreas de Marruecos. Agadir, Marruecos.", "طالب دكتوراه في البلوك تشين والأنظمة الموزعة بجامعة ابن زهر، ومهندس دولة في الهندسة المعلوماتية، تخصص هندسة البرمجيات. 16 سنة من الخبرة في القوات الملكية الجوية. أكادير، المغرب."],
 "Étudiant PhD et ingénieur d'État en génie informatique, option génie logiciel": ["PhD student and State Engineer in computer engineering, software engineering track", "Estudiante de doctorado e ingeniero de Estado en informática, especialidad en ingeniería de software", "طالب دكتوراه ومهندس دولة في الهندسة المعلوماتية، تخصص هندسة البرمجيات"],
-"Je prépare un doctorat sur la blockchain et les systèmes distribués à l'Université Ibn Zohr, à Agadir. Je conçois des applications et je sécurise les réseaux qui les portent.": ["I am preparing a PhD on blockchain and distributed systems at Ibn Zohr University in Agadir. I design applications and secure the networks they run on.", "Preparo un doctorado sobre blockchain y sistemas distribuidos en la Universidad Ibn Zohr, en Agadir. Diseño aplicaciones y protejo las redes que las sostienen.", "أُعِدّ أطروحة دكتوراه حول البلوك تشين والأنظمة الموزعة بجامعة ابن زهر في أكادير. أصمّم التطبيقات وأؤمّن الشبكات التي تعمل عليها."],
+"Je prépare actuellement un doctorat en blockchain et systèmes distribués. Je travaille également dans les domaines du DevOps, de la sécurité des réseaux, de la cybersécurité et des centres opérationnels de sécurité (SOC).": ["I am currently preparing a PhD in blockchain and distributed systems. I also work in DevOps, network security, cybersecurity and security operations centers (SOC).", "Actualmente preparo un doctorado en blockchain y sistemas distribuidos. También trabajo en los ámbitos de DevOps, la seguridad de redes, la ciberseguridad y los centros de operaciones de seguridad (SOC).", "أُعِدّ حاليًا أطروحة دكتوراه في البلوك تشين والأنظمة الموزعة. أعمل أيضًا في مجالات DevOps وأمن الشبكات والأمن السيبراني ومراكز عمليات الأمن (SOC)."],
 "Actuellement en recherche d'une opportunité professionnelle.": ["Currently looking for a professional opportunity.", "Actualmente en búsqueda de una oportunidad profesional.", "أبحث حاليًا عن فرصة مهنية."],
 "Me contacter": ["Contact me", "Contactarme", "تواصل معي"],
 "Voir mon CV (PDF)": ["View my CV (PDF, in French)", "Ver mi CV (PDF, en francés)", "سيرتي الذاتية (PDF بالفرنسية)"],
@@ -145,6 +145,11 @@ const TRADUCTIONS = {
 "Parlons de votre projet ou de votre équipe": ["Let's talk about your project or your team", "Hablemos de su proyecto o de su equipo", "لنتحدث عن مشروعك أو فريقك"],
 "Je suis basé à Agadir. Le plus simple est de m'écrire par e-mail.": ["I am based in Agadir. Email is the easiest way to reach me.", "Vivo en Agadir. Lo más sencillo es escribirme por correo.", "أقيم في أكادير. أسهل طريقة للتواصل معي هي البريد الإلكتروني."],
 
+// Cours
+"Cours à télécharger": ["Courses to download", "Cursos para descargar", "دروس للتحميل"],
+"Mes cours et exercices de mathématiques et d'informatique, en PDF.": ["My mathematics and computer science courses and exercises, in PDF.", "Mis cursos y ejercicios de matemáticas e informática, en PDF.", "دروسي وتماريني في الرياضيات والمعلوميات، بصيغة PDF."],
+"Informatique": ["Computer science", "Informática", "المعلوميات"],
+"Aucun cours pour le moment.": ["No courses yet.", "Todavía no hay cursos.", "لا توجد دروس حاليًا."],
 // Blog
 "Blog, Mohamed ZAIN": ["Blog, Mohamed ZAIN", "Blog, Mohamed ZAIN", "المدونة، Mohamed ZAIN"],
 "Sujets à venir sur le blog de Mohamed ZAIN : cybersécurité, DevOps, intelligence artificielle et mathématiques.": ["Upcoming topics on Mohamed ZAIN's blog: cybersecurity, DevOps, artificial intelligence and mathematics.", "Próximos temas en el blog de Mohamed ZAIN: ciberseguridad, DevOps, inteligencia artificial y matemáticas.", "مواضيع قادمة في مدونة Mohamed ZAIN: الأمن السيبراني وDevOps والذكاء الاصطناعي والرياضيات."],

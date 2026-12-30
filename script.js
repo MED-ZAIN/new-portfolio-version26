@@ -53,3 +53,19 @@ if (liens.length) {
     addEventListener('resize', signaler);
     signaler();
 }
+
+// Apparition au défilement : seuls les éléments situés sous l'écran attendent leur tour
+if ('IntersectionObserver' in window) {
+    const observateur = new IntersectionObserver((entrees) => {
+        entrees.filter((e) => e.isIntersecting).forEach(({ target }, i) => {
+            target.style.transitionDelay = Math.min(i, 5) * 60 + 'ms';
+            target.classList.remove('attente');
+            observateur.unobserve(target);
+        });
+    }, { rootMargin: '0px 0px -40px' });
+    for (const el of document.querySelectorAll('.band .ligne, .carte, .certs li, .contact li, .sujets li')) {
+        if (el.getBoundingClientRect().top < innerHeight) continue;
+        el.classList.add('revele', 'attente');
+        observateur.observe(el);
+    }
+}

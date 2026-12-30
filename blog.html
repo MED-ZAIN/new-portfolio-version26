@@ -30,6 +30,8 @@
         <symbol id="l-bug-off" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-8" /><path d="M12.656 7H14a4 4 0 0 1 4 4v1.344" /><path d="M14.12 3.88 16 2" /><path d="M17.123 17.123A6 6 0 0 1 6 14v-3a4 4 0 0 1 1.72-3.287" /><path d="m2 2 20 20" /><path d="M21 5a4 4 0 0 1-3.55 3.97" /><path d="M22 13h-3.344" /><path d="M3 21a4 4 0 0 1 3.81-4" /><path d="M3 5a4 4 0 0 0 3.55 3.97" /><path d="M6 13H2" /><path d="m8 2 1.88 1.88" /><path d="M9.712 4.06A3 3 0 0 1 15 6v1.13" /></g></symbol>
         <symbol id="l-chart-spline" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7" /></g></symbol>
         <symbol id="l-cloud" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" /></g></symbol>
+        <symbol id="l-code-xml" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></g></symbol>
+        <symbol id="l-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></g></symbol>
         <symbol id="l-dices" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /><path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /><path d="M6 18h.01" /><path d="M10 14h.01" /><path d="M15 6h.01" /><path d="M18 9h.01" /></g></symbol>
         <symbol id="l-folder-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10.5 8 13l2 2.5" /><path d="m14 10.5 2 2.5-2 2.5" /><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z" /></g></symbol>
         <symbol id="l-graduation-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></g></symbol>
@@ -86,6 +88,7 @@
                 <a href="#devops"><svg class="ic" aria-hidden="true"><use href="#l-cloud"/></svg>DevOps et DevSecOps</a>
                 <a href="#ia"><svg class="ic" aria-hidden="true"><use href="#l-brain"/></svg>Intelligence artificielle</a>
                 <a href="#mathematiques"><svg class="ic" aria-hidden="true"><use href="#l-sigma"/></svg>Mathématiques</a>
+                <a href="#cours"><svg class="ic" aria-hidden="true"><use href="#l-graduation-cap"/></svg>Cours à télécharger</a>
             </nav>
         </section>
 
@@ -128,10 +131,35 @@
                 <li><svg class="ic" aria-hidden="true"><use href="#l-graduation-cap"/></svg><h3>Mathématiques du bac : exercices types et méthodes</h3><p>Chapitres, méthodes et exercices corrigés.</p></li>
             </ul>
         </section>
+
+        <!-- Pour déposer un cours :
+             1. copiez le PDF dans le dossier cours/maths ou cours/info (nom sans espace ni accent) ;
+             2. ajoutez cette ligne entre <ul> et </ul>, dans la bonne matière :
+             <li><a href="cours/maths/mon-cours.pdf" target="_blank"><strong>Titre du cours</strong><span>Licence, 2026</span><svg class="ic" aria-hidden="true"><use href="#l-download"/></svg></a></li>
+             Le message « Aucun cours pour le moment » disparaît tout seul. -->
+        <section class="band" id="cours">
+            <h2><span class="tuile"><svg class="ic" aria-hidden="true"><use href="#l-graduation-cap"/></svg></span>Cours à télécharger</h2>
+            <p>Mes cours et exercices de mathématiques et d'informatique, en PDF.</p>
+            <div class="cours">
+                <div class="group">
+                    <h3><svg class="ic" aria-hidden="true"><use href="#l-sigma"/></svg>Mathématiques</h3>
+                    <ul>
+                    </ul>
+                    <p class="vide">Aucun cours pour le moment.</p>
+                </div>
+                <div class="group">
+                    <h3><svg class="ic" aria-hidden="true"><use href="#l-code-xml"/></svg>Informatique</h3>
+                    <ul>
+                    </ul>
+                    <p class="vide">Aucun cours pour le moment.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="foot band">
-        <p>Mohamed ZAIN, Agadir, Maroc</p>
+        <p>Mohamed ZAIN, © 2026 Maroc</p>
+        <p>v 2.3.30</p>
         <p><a href="index.html">Retour au portfolio</a></p>
     </footer>
     <script src="langues.js"></script>
