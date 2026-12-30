@@ -1,577 +1,324 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta name="google-site-verification" content="pcNrlMw9sghJxxkcfiMuOTTZz00xNHs1HiVaSpXw4IY" />
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Mohamed ZAIN</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="google-site-verification" content="pcNrlMw9sghJxxkcfiMuOTTZz00xNHs1HiVaSpXw4IY">
+    <title>Mohamed ZAIN, étudiant PhD et ingénieur d'État</title>
+    <meta name="description" content="Étudiant PhD en blockchain et systèmes distribués à l'Université Ibn Zohr, ingénieur d'État en génie informatique, option génie logiciel. 16 ans d'expérience au sein des Forces Royales Air. Agadir, Maroc.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohamed ZAIN, étudiant PhD et ingénieur d'État">
+    <meta property="og:description" content="Étudiant PhD en blockchain et systèmes distribués à l'Université Ibn Zohr, ingénieur d'État en génie informatique, option génie logiciel. 16 ans d'expérience au sein des Forces Royales Air. Agadir, Maroc.">
+    <meta property="og:image" content="https://med-zain.info/images/medzain25.jpg">
+    <meta property="og:locale" content="fr_FR">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b4f8a'/%3E%3Cpath d='M6 23V9l5 7 5-7v14M19 9h8l-8 14h8' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@latest/font/simple-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
-    <style>
-        /* Visitor Counter Styles */
-        .visitor-counter {
-            text-align: center;
-            padding: 2rem;
-            background: linear-gradient(135deg, rgba(255, 77, 90, 0.1), rgba(42, 42, 42, 0.1));
-            color: #f5f5f5;
-            font-family: 'Playfair Display', serif;
-            font-size: 1.3rem;
-            margin-top: 3rem;
-            border-top: 1px solid rgba(255, 77, 90, 0.2);
-            box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s ease;
-        }
-        .visitor-counter span {
-            font-weight: 700;
-            color: #FF4D5A;
-            display: inline-block;
-            transition: transform 0.5s ease;
-        }
-        [data-theme="dark"] .visitor-counter {
-            background: linear-gradient(135deg, rgba(42, 42, 42, 0.2), rgba(227, 227, 227, 0.2));
-            color: #2a2a2a;
-            border-top: 1px solid rgba(42, 42, 42, 0.3);
-        }
-        [data-theme="dark"] .visitor-counter span {
-            color: #2a2a2a;
-        }
-    </style>
+    <script>
+        /* Applique le thème choisi avant l'affichage, pour éviter un flash */
+        try { const t = localStorage.getItem('mz-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
 </head>
-<body data-theme="light">
-    <div class="loading-screen">
-        <div class="tech-loader" aria-label="Chargement en cours"></div>
-        <div class="loading-text">Actuellement en recherche d’une opportunité professionnelle</div>
-    </div>
-   
-    <nav class="navbar">
-        <h2>Portfolio - Mohamed ZAIN</h2>
-        <ul class="nav-links">
-            <li><a href="#home">À propos</a></li>
-            <li><a href="#education">Éducation</a></li>
-            <li><a href="#experience">Expérience</a></li>
-            <li><a href="#projects">Projets</a></li>
-            <li><a href="#certificat">Certificats</a></li>
-        </ul>
-        <div class="nav-right">
-            <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()">🌓</button>
-            <button class="hamburger">☰</button>
-        </div>
-    </nav>
-
-    <section class="hero" id="home">
-        <div class="hero-content reveal">
-
-            <h1 class="typing-effect">Ingénieur d'État en Génie Informatique</h1>
-            <p> Déve. Web | Administration & Architecture Réseau | IA </p>
-
-            <h5>Ingénieur d’État en informatique avec 16 ans d’expérience au sein des Forces Royales Air, dont 3 ans spécialisés en sécurité réseau et cybersécurité.</h5>
-            <div class="skills-section">
-                <div class="skills-icons">
-                    <i class="devicon-angularjs-plain colored" title="Angular"></i>
-                    <i class="devicon-python-plain colored" title="Python"></i>
-                    <i class="devicon-nodejs-plain colored" title="Node.js"></i>
-                    <i class="devicon-mysql-plain colored" title="MySQL"></i>
-                    <i class="devicon-php-plain colored" title="PHP"></i>
-                    <i class="devicon-java-plain colored" title="Java"></i>
-                    <i class="devicon-git-plain colored" title="Git"></i>
-                    <i class="devicon-linux-plain colored" title="Linux"></i>
-                    <i class="devicon-docker-plain colored" title="Docker"></i>
-                    <i class="devicon-jenkins-plain colored" title="Jenkins"></i>
-                    <i class="devicon-spring-plain colored" title="Spring Boot"></i>
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="nav">
+        <a class="brand" href="index.html">Mohamed ZAIN</a>
+        <nav id="menu" aria-label="Navigation principale">
+            <a href="#recherche">Recherche et éducation</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#projets">Projets</a>
+            <a href="#formation">Formation</a>
+            <a href="#competences">Compétences</a>
+            <a href="#certificats">Certificats</a>
+            <a href="#contact">Contact</a>
+            <a href="blog.html">Blog</a>
+        </nav>
+        <div class="outils">
+            <div class="lang">
+                <button id="langue" class="icon" type="button" aria-label="Langue" aria-expanded="false" aria-controls="langues">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c3 2.6 4.3 5.8 4.3 9.5s-1.3 6.9-4.3 9.5c-3-2.6-4.3-5.8-4.3-9.5S9 5.1 12 2.5zM3.2 8.8h17.6M3.2 15.2h17.6"/></g></svg>
+                </button>
+                <div id="langues">
+                    <button type="button" lang="fr" aria-pressed="true">Français</button>
+                    <button type="button" lang="en" aria-pressed="false">English</button>
+                    <button type="button" lang="es" aria-pressed="false">Español</button>
+                    <button type="button" lang="ar" aria-pressed="false">العربية</button>
                 </div>
             </div>
-            <div class="cta-social-container">
+            <button id="theme" class="icon" type="button" aria-label="Changer de thème">
+                <svg class="lune" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.2A8.8 8.8 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7z"/></svg>
+                <svg class="soleil" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg>
+            </button>
+        </div>
+        <button id="burger" class="icon" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></g></svg>
+        </button>
+    </header>
 
-
-                <a href="CV_MedZain_30.pdf" id="downloadCV">
-                <button class="cta-button">Télécharger mon CV</button>
-</a>
-
-               
-
-                <div class="social-icons">
-                    <a href="https://github.com/MED-ZAIN" target="_blank" class="social-icon github">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="mailto:medzainmed08@gmail.com" class="social-icon gmail">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/𝑴𝒐𝒉𝒂𝒎𝒆𝒅-zain-4899a5191" target="_blank" class="social-icon linkedin">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://wa.me/212661241508?text=Bonjour,%20je%20souhaite%20vous%20contacter." target="_blank" class="social-icon whatsapp">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
+    <main id="contenu">
+        <section class="hero">
+            <div class="intro">
+                <h1><span class="sr">Mohamed ZAIN, </span>Étudiant PhD et ingénieur d'État en génie informatique, option génie logiciel</h1>
+                <p>Je prépare un doctorat sur la blockchain et les systèmes distribués à l'Université Ibn Zohr, à Agadir. Je conçois des applications et je sécurise les réseaux qui les portent.</p>
+                <p class="open">Actuellement en recherche d'une opportunité professionnelle.</p>
+                <div class="actions">
+                    <a class="btn" href="#contact">Me contacter</a>
+                    <a class="btn ghost" href="CV_MedZain_30.pdf" target="_blank">Voir mon CV (PDF)</a>
+                    <div class="social">
+                        <a class="icon" href="mailto:medzainmed08@gmail.com" aria-label="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zM2 6l10 7 10-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+                        <a class="icon" href="https://www.linkedin.com/in/𝑴𝒐𝒉𝒂𝒎𝒆𝒅-zain-4899a5191" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                        <a class="icon" href="https://github.com/MED-ZAIN" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="hero-image">
-            <img src="images/medzain25.jpg" alt="Image d'illustration" class="image-right">
-        </div>
-    </section>
-
-    <section class="education" id="education">
-        <div class="education-content">
-            <h2>Éducation</h2>
-            <p>Mon parcours académique et mes qualifications professionnelles.</p>
-            <ul class="education-list">
-                <li>
-                    <strong>Diplôme d'Ingénieur d'État</strong><br>
-                    Génie Informatique, Option Génie Logiciel<br>
-                    Universiapolis-Polytechnique Agadir (2022 - 2025)
-                </li>
-                <li>
-                    <strong>Licence Fondamentale</strong><br>
-                    Mathématiques Appliquées<br>
-                    Université Ibn Zohr Agadir (2017-2021)
-                </li>
-                <li>
-                    <strong>Bac+4</strong><br>
-                    Sciences Techniques<br>
-                    Écoles Royales Air Marrakech (2007-2012)
-                </li>
-                <li>
-                    <strong>Baccalauréat</strong><br>
-                    Sciences Expérimentales<br>
-                    Lycée Hassan 1er Tiznit (1994-2007)
-                </li>
+            <img src="images/medzain25.jpg" alt="Portrait de Mohamed ZAIN" width="800" height="800" fetchpriority="high">
+            <ul class="facts">
+                <li><strong>16 ans</strong> au sein des Forces Royales Air</li>
+                <li><strong>3 ans</strong> en sécurité réseau et cybersécurité</li>
+                <li><strong>17</strong> certificats vérifiables en ligne</li>
             </ul>
-        </div>
-    </section>
-    
-    <section class="experience" id="experience">
-        <h2>Expérience Professionnelle</h2>
-        <p>Mon parcours au sein des Forces Royales Air</p>
+        </section>
 
-
-        
-
-
-
-        <div class="experience-timeline">
-            <article class="experience-item">
-                <div class="experience-content">
-                    <div class="experience-period">Décembre 2025–jusqu’à présent</div>
-                    <h3 class="experience-title">Analyste en Cybersecurity SOC</h3>
-                    <div class="experience-location">IT6 ET JobInTech - Agadir</div>
-                    <div class="experience-description">
-                       Surveillance et analyse des événements de sécurité via SIEM.
-                       Détection des incidents et participation à la réponse aux menaces.
+        <section class="band" id="recherche">
+            <h2>Recherche et éducation</h2>
+            <ol>
+                <li class="ligne">
+                    <div class="quand"><p>En cours</p></div>
+                    <div>
+                        <h3>Doctorat, blockchain et systèmes distribués</h3>
+                        <p>Université Ibn Zohr, Agadir</p>
+                        <p class="soft">Ce sujet réunit mes trois domaines : les mathématiques appliquées, le génie logiciel et la sécurité des réseaux.</p>
                     </div>
-
-</article>
-       
-            <article class="experience-item">
-                <div class="experience-content">
-
-
-
-                    <div class="experience-period">2022 - 2024</div>
-                    <h3 class="experience-title">Spécialiste en Laboratoire Informatique</h3>
-                    <div class="experience-location">État-Major de la Zone Sud des FAR - Agadir</div>
-                    <div class="experience-description">
-                        Gestion et maintenance des infrastructures réseau et systèmes
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>2022 – 2025</p></div>
+                    <div>
+                        <h3>Diplôme d'ingénieur d'État, génie logiciel</h3>
+                        <p>Universiapolis – Polytechnique, Agadir</p>
                     </div>
-
-
-                
-
-
-
-                </div>
-            </article>
-            <article class="experience-item">
-                <div class="experience-content">
-                    <div class="experience-period">2012 - 2022</div>
-                    <h3 class="experience-title">Instructeur des Forces Royales Air</h3>
-                    <div class="experience-location">Marrakech, Laayoune, Guelmim, Agadir</div>
-                    <div class="experience-description">
-                        Formation et supervision des équipes militaires
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>2017 – 2021</p></div>
+                    <div>
+                        <h3>Licence de mathématiques appliquées</h3>
+                        <p>Université Ibn Zohr, Agadir</p>
                     </div>
-                </div>
-            </article>
-            <article class="experience-item">
-                <div class="experience-content">
-                    <div class="experience-period">2008-2012</div>
-                    <h3 class="experience-title">Stage et Formation</h3>
-                    <div class="experience-location">ERA, Marrakech</div>
-                    <div class="experience-description">
-                        Formation et stage à l'École des Forces Royales Air
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>2007 – 2012</p></div>
+                    <div>
+                        <h3>Bac+4 en sciences techniques</h3>
+                        <p>Écoles Royales Air, Marrakech</p>
                     </div>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <section class="projects" id="projects">
-        <h2>Mes Projets</h2>
-        <p>Projets en développement web, logiciel et sécurité réseau.</p>
-        <div class="project-grid">
-            <div class="project-card reveal">
-                <div class="project-image-container">
-                    <img src="images/imageU.png" class="project-image" alt="Projet de sécurité des infrastructures réseau">
-                </div>
-                <div class="project-info">
-                    <h3>Stage de 5ᵉ Année – PFE : Détection des Vulnérabilités avec IA</h3>
-                    <div class="tags-container">
-                        <span class="tag">Spring Boot</span>
-                        <span class="tag">Thymeleaf</span>
-                        <span class="tag">PostgreSQL</span>
-                        <span class="tag">Git & GitHub</span>
-                        <span class="tag">Jenkins</span>
-                        <span class="tag">Docker</span>
-                        <span class="tag">SonarQube</span>
-                        <span class="tag">AWS</span>
-                        <span class="tag">API GPT-4o / Ollama</span>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>2007</p></div>
+                    <div>
+                        <h3>Baccalauréat en sciences expérimentales</h3>
+                        <p>Lycée Hassan 1er, Tiznit</p>
                     </div>
-                    <p><strong>Union IT Services – Casablanca</strong></p>
-                    <p><strong>Mars – Juillet 2025</strong></p>
-                    <a href="https://drive.google.com/file/d/1-XLGPmFy3SkefYLeLvo7i5typxcSXGIL/view?usp=sharing" class="read-more-link">
-                        Voir le Lab
-                        <svg class="arrow-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-image-container">
-                    <img src="images/imageU.png" class="project-image" alt="Sécurité des infrastructures réseau">
-                </div>
-                <div class="project-info">
-                    <h3>Stage de 4ᵉ Année : Sécurité des Infrastructures Réseau</h3>
-                    <div class="tags-container">
-                        <span class="tag">ADDS</span>
-                        <span class="tag">DNS</span>
-                        <span class="tag">DHCP</span>
-                        <span class="tag">Router (OSPF)</span>
-                        <span class="tag">FortiGate</span>
-                        <span class="tag">Switch (VLANs)</span>
+                </li>
+            </ol>
+        </section>
+
+        <section class="band" id="parcours">
+            <h2>Parcours</h2>
+            <p class="lead">J'ai préparé ma licence de mathématiques et commencé mon cycle d'ingénieur sans quitter les Forces Royales Air.</p>
+            <ol>
+                <li class="ligne">
+                    <div class="quand"><p>2022 – 2024</p><p class="soft">2 ans</p></div>
+                    <div>
+                        <h3>Spécialiste en laboratoire informatique</h3>
+                        <p>État-Major de la Zone Sud, Agadir</p>
+                        <p>Gestion et maintenance des infrastructures réseau et des systèmes.</p>
                     </div>
-                    <p><strong>Union IT Service, Casablanca</strong></p>
-                    <p><strong>Août-Octobre 2024</strong></p>
-                    <a href="https://drive.google.com/file/d/131rYjvzebxOtfQh_BlCHIfpXuzmq__Pb/view?usp=sharing" class="read-more-link">
-                        Voir le Lab
-                        <svg class="arrow-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-image-container">
-                    <img src="images/imageAF.png" class="project-image" alt="Opérations cyberdéfensives">
-                </div>
-                <div class="project-info">
-                    <h3>Formation : Opérations Cyberdéfensives, African Lion</h3>
-                    <div class="tags-container">
-                        <span class="tag">Security Onion</span>
-                        <span class="tag">Caldera</span>
-                        <span class="tag">Wireshark</span>
-                        <span class="tag">Metasploit6</span>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>2012 – 2022</p><p class="soft">10 ans</p></div>
+                    <div>
+                        <h3>Instructeur des Forces Royales Air</h3>
+                        <p>Formation et supervision des équipes militaires.</p>
+                        <ul class="tags"><li>Marrakech</li><li>Laâyoune</li><li>Guelmim</li><li>Agadir</li></ul>
                     </div>
-                    <p><strong>État-Major de la Zone Sud, Agadir</strong></p>
-                    <p><strong>22 Avril 2024</strong></p>
-                    <a href="#" class="read-more-link">
-                        En savoir plus
-                        <svg class="arrow-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-image-container">
-                    <img src="images/imageAF.png" class="project-image" alt="Opérations cyberdéfensives">
-                </div>
-                <div class="project-info">
-                    <h3>Formation : Cybersécurité, African Lion</h3>
-                    <div class="tags-container">
-                        <span class="tag">Security Onion</span>
-                        <span class="tag">Linux</span>
-                        <span class="tag">Wireshark</span>
-                        <span class="tag">MITRE ATT&amp;CK</span>
-                        <span class="tag">PowerShell</span>
-                        <span class="tag">C2</span>
-                        <span class="tag">C3</span>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>2008 – 2012</p><p class="soft">4 ans</p></div>
+                    <div>
+                        <h3>Stage et formation militaire</h3>
+                        <p>École des Forces Royales Air, Marrakech</p>
                     </div>
-                    <p><strong>État-Major de la Zone Sud, Agadir</strong></p>
-                    <p><strong>17 Mai 2023</strong></p>
-                    <a href="#" class="read-more-link">
-                        En savoir plus
-                        <svg class="arrow-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-image-container">
-                    <img src="images/imagePO.png" class="project-image" alt="Projet académique">
-                </div>
-                <div class="project-info">
-                    <h3>Projet Académique : Application Web</h3>
-                    <div class="tags-container">
-                        <span class="tag">JEE</span>
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">PhpMyAdmin</span>
-                        <span class="tag">GlassFish</span>
-                        <span class="tag">Struts</span>
-                        <span class="tag">JSP</span>
-                        <span class="tag">Servlets</span>
+                </li>
+            </ol>
+        </section>
+
+        <section class="band" id="projets">
+            <h2>Projets et stages</h2>
+            <ol>
+                <li class="ligne">
+                    <div class="quand"><p>Mars – juillet 2025</p></div>
+                    <div>
+                        <h3>Détecter les vulnérabilités du code source avec l'IA</h3>
+                        <p>Projet de fin d'études, Union IT Services, Casablanca</p>
+                        <dl>
+                            <div><dt>Analyse</dt><dd>SonarQube, GPT‑4o, Ollama</dd></div>
+                            <div><dt>Application</dt><dd>Spring Boot, Thymeleaf, PostgreSQL</dd></div>
+                            <div><dt>Intégration</dt><dd>GitHub, Jenkins</dd></div>
+                            <div><dt>Déploiement</dt><dd>Docker, AWS EC2</dd></div>
+                        </dl>
+                        <a class="link" href="https://drive.google.com/file/d/1-XLGPmFy3SkefYLeLvo7i5typxcSXGIL/view?usp=sharing" target="_blank" rel="noopener noreferrer">Voir le lab<span class="sr"> : Détecter les vulnérabilités du code source avec l'IA</span></a>
                     </div>
-                    <p><strong>Universiapolis-Polytechnique</strong></p>
-                    <p><strong>Décembre 2023</strong></p>
-                    <a href="https://drive.google.com/file/d/1ukd0OG-ZGhgOIVlRnoyaw5vAvD-z4WGe/view?usp=sharing" class="read-more-link">
-                        Voir la Vidéo
-                        <svg class="arrow-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-image-container"> 
-                    <img src="images/imageAM.png" class="project-image" alt="Application d’éco-commerce">
-                </div>
-                <div class="project-info">
-                    <h3>Stage de 3ᵉ Année : Application d’Éco-commerce</h3>
-                    <div class="tags-container">
-                        <span class="tag">React TS</span>
-                        <span class="tag">Bootstrap</span>
-                        <span class="tag">Node.js</span>
-                        <span class="tag">MongoDB</span>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>Août – octobre 2024</p></div>
+                    <div>
+                        <h3>Sécurité des infrastructures réseau</h3>
+                        <p>Stage de 4ᵉ année, Union IT Services, Casablanca</p>
+                        <ul class="tags soft"><li>AD DS</li><li>DNS</li><li>DHCP</li><li>OSPF</li><li>VLAN</li><li>FortiGate</li></ul>
+                        <a class="link" href="https://drive.google.com/file/d/131rYjvzebxOtfQh_BlCHIfpXuzmq__Pb/view?usp=sharing" target="_blank" rel="noopener noreferrer">Voir le lab<span class="sr"> : Sécurité des infrastructures réseau</span></a>
                     </div>
-                    <p><strong>À distance, Virginia, USA</strong></p>
-                    <p><strong>Août-Octobre 2023</strong></p>
-                    <a href="https://drive.google.com/file/d/1NYq6lD1VHpoIOiR_ssS8PHjpDCGQyj97/view?usp=sharing" class="read-more-link">
-                        Voir la Vidéo
-                        <svg class="arrow-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-image-container"> 
-                    <img src="images/imageFI.png" class="project-image" alt="Création de portfolios">
-                </div>
-                <div class="project-info">
-                    <h3>Création de Portfolios</h3>
-                    <div class="tags-container">
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS</span>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>Janvier – février 2025</p></div>
+                    <div>
+                        <h3>Réservation de billets</h3>
+                        <p>Application web pour rechercher, réserver et gérer des billets</p>
+                        <ul class="tags soft"><li>Spring Boot</li><li>Angular</li><li>MySQL</li><li>API REST</li></ul>
                     </div>
-                    <p><strong>Projet Freelance</strong></p>
-                    <p><strong>2024</strong></p>
-                    <a href="https://drive.google.com/file/d/1_pp74ItVwsXhen9iQIFx4W5uC0DYmagw/view?usp=sharing" class="read-more-link">
-                        Voir la Vidéo
-                        <svg class="arrow-icon" viewBox="0 0 24 24">
-                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>Août – octobre 2023</p></div>
+                    <div>
+                        <h3>Application d'e-commerce</h3>
+                        <p>Stage de 3ᵉ année, à distance (Virginie, États-Unis)</p>
+                        <ul class="tags soft"><li>React</li><li>TypeScript</li><li>Node.js</li><li>MongoDB</li><li>Bootstrap</li></ul>
+                        <a class="link" href="https://drive.google.com/file/d/1NYq6lD1VHpoIOiR_ssS8PHjpDCGQyj97/view?usp=sharing" target="_blank" rel="noopener noreferrer">Voir la vidéo<span class="sr"> : Application d'e-commerce</span></a>
+                    </div>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>Décembre 2023</p></div>
+                    <div>
+                        <h3>Application web Java EE</h3>
+                        <p>Projet académique, Universiapolis – Polytechnique</p>
+                        <ul class="tags soft"><li>Struts</li><li>JSP</li><li>Servlets</li><li>GlassFish</li><li>phpMyAdmin</li></ul>
+                        <a class="link" href="https://drive.google.com/file/d/1ukd0OG-ZGhgOIVlRnoyaw5vAvD-z4WGe/view?usp=sharing" target="_blank" rel="noopener noreferrer">Voir la vidéo<span class="sr"> : Application web Java EE</span></a>
+                    </div>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>2024</p></div>
+                    <div>
+                        <h3>Création de portfolios</h3>
+                        <p>Projet freelance</p>
+                        <ul class="tags soft"><li>JavaScript</li><li>HTML5</li><li>CSS</li></ul>
+                        <a class="link" href="https://drive.google.com/file/d/1_pp74ItVwsXhen9iQIFx4W5uC0DYmagw/view?usp=sharing" target="_blank" rel="noopener noreferrer">Voir la vidéo<span class="sr"> : Création de portfolios</span></a>
+                    </div>
+                </li>
+            </ol>
+        </section>
 
-    <section id="certificat" class="section">
-        <h2>Certificats</h2>
-        <div class="certificates-container">
+        <section class="band" id="formation">
+            <h2>Formation</h2>
+            <ol>
+                <li class="ligne">
+                    <div class="quand"><p>Depuis décembre 2025</p></div>
+                    <div>
+                        <h3>Formation d'analyste SOC en cybersécurité</h3>
+                        <p>IT6 et JobInTech, Agadir</p>
+                        <p>Surveillance et analyse des événements de sécurité via SIEM, détection des incidents et participation à la réponse aux menaces.</p>
+                    </div>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>Avril 2024</p></div>
+                    <div>
+                        <h3>Opérations cyberdéfensives, African Lion</h3>
+                        <p>Exercice maroco-américain, État-Major de la Zone Sud, Agadir</p>
+                        <p class="soft">Security Onion, Caldera, Wireshark, Metasploit</p>
+                    </div>
+                </li>
+                <li class="ligne">
+                    <div class="quand"><p>Mai 2023</p></div>
+                    <div>
+                        <h3>Initiation à la cybersécurité, African Lion</h3>
+                        <p>Exercice maroco-américain, État-Major de la Zone Sud, Agadir</p>
+                        <p class="soft">Security Onion, Wireshark, MITRE ATT&amp;CK, PowerShell, Linux, C2</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
 
+        <section class="band" id="competences">
+            <h2>Compétences</h2>
+            <dl>
+                <div class="ligne"><dt>Sécurité</dt><dd>Wazuh, Suricata, Sysmon, Security Onion, Wireshark, Caldera, Metasploit, MITRE ATT&amp;CK</dd></div>
+                <div class="ligne"><dt>Réseaux et systèmes</dt><dd>OSPF, VLAN, Active Directory, DNS, DHCP, FortiGate, Windows Server, Linux, PowerShell</dd></div>
+                <div class="ligne"><dt>Développement</dt><dd>Java, Spring Boot, Angular, JavaScript, Node.js, PHP, Laravel, Python, C, C++</dd></div>
+                <div class="ligne"><dt>DevOps et cloud</dt><dd>Docker, Jenkins, SonarQube, Git, GitHub, AWS EC2</dd></div>
+                <div class="ligne"><dt>Bases de données</dt><dd>PostgreSQL, MySQL, MongoDB</dd></div>
+                <div class="ligne"><dt>IA appliquée</dt><dd>API OpenAI, Ollama, Claude, DeepSeek</dd></div>
+                <div class="ligne"><dt>Langues</dt><dd><ul class="tags niveaux"><li>Arabe <small>langue maternelle</small></li><li>Français <small>B2</small></li><li>Anglais <small>B1</small></li></ul></dd></div>
+            </dl>
+        </section>
 
-                <div class="certificate">
-                <img src="images/imageRED.png" alt="Oracle AI" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1pP3fbXvkLRXVniJs1wOUabhB_Ut9eYfE/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certified Cybersecurity Educator Professional (CCEP)<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Red Team Leaders</p>
-                    <p class="date">Decembre 31, 2025</p>
-                </div>
+        <section class="band" id="certificats">
+            <h2>Certificats</h2>
+            <p class="lead">17 certificats, chacun avec son justificatif en ligne.</p>
+            <div class="groupes">
+            <div class="group">
+                <h3>Cybersécurité et réseaux</h3>
+                <ul class="certs">
+                    <li><a href="https://drive.google.com/file/d/1pP3fbXvkLRXVniJs1wOUabhB_Ut9eYfE/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageRED.png" alt="" width="44" height="44" loading="lazy"><span><strong>Certified Cybersecurity Educator Professional (CCEP)</strong><small>Red Team Leaders, déc. 2025</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1zZKoO2i0N4gskvoNxwInpxifowm0jZjE/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageRED.png" alt="" width="44" height="44" loading="lazy"><span><strong>Certified Red Team Operations Management (CRTOM)</strong><small>Red Team Leaders, déc. 2025</small></span></a></li>
+                    <li><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/ENQHJD634MX4" target="_blank" rel="noopener noreferrer"><img src="images/imageG.png" alt="" width="44" height="44" loading="lazy"><span><strong>Cybersécurité</strong><small>Google, Coursera, oct. 2024</small></span></a></li>
+                    <li><a href="https://www.coursera.org/account/accomplishments/certificate/6VAMN7GTEAW5" target="_blank" rel="noopener noreferrer"><img src="images/imageSC.png" alt="" width="44" height="44" loading="lazy"><span><strong>SOC</strong><small>Cisco, Coursera, oct. 2024</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1MA0vDnTgarzy70vir7Xs2Ohme_uNRO7I/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageP.png" alt="" width="44" height="44" loading="lazy"><span><strong>Wireshark</strong><small>Coursera, oct. 2024</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/19rbJKYFvOAkGGCBHpj0h3vvUfr8-GG65/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageEC.png" alt="" width="44" height="44" loading="lazy"><span><strong>Ethical Hacking</strong><small>EC-Council, mai 2024</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1XvGIMO2C6hHnkvcMkCDTR4mQhS2Rl8pp/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageEC.png" alt="" width="44" height="44" loading="lazy"><span><strong>SQL Injection Attacks</strong><small>EC-Council, mars 2024</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1q804dasIUHaDycXcK4on9dgTq7SFyrT1/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageG.png" alt="" width="44" height="44" loading="lazy"><span><strong>Administration réseau</strong><small>Google, Coursera, mars 2024</small></span></a></li>
+                </ul>
             </div>
+            <div class="group">
+                <h3>Cloud, DevOps et IA</h3>
+                <ul class="certs">
+                    <li><a href="https://drive.google.com/file/d/10D9Omhf_8soXfbLhT6DuZbmzwdwUeMXH/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/oracle1.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Oracle Cloud Infrastructure 2025 Generative AI Professional</strong><small>Oracle, août 2025</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1LZxCQbU6KpAnLLv0f7twsRGv0qQ1SK5o/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageOO.png" alt="" width="44" height="44" loading="lazy"><span><strong>Git et GitHub pour développeurs</strong><small>Orange, juil. 2025</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1U2Pd-TsHnHxQTwUM4jUSaSTRep2-TPWn/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageOO.png" alt="" width="44" height="44" loading="lazy"><span><strong>Kubernetes : déploiement automatisé et gestion d'applications à grande échelle</strong><small>Orange, juin 2025</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/18pOph-zA5m2XsvdiAW-vly1ExPoDj-vy/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageAWS.png" alt="" width="44" height="44" loading="lazy"><span><strong>AWS Cloud Practitioner Essentials</strong><small>AWS, mars 2025</small></span></a></li>
+                </ul>
+            </div>
+            <div class="group">
+                <h3>Développement et données</h3>
+                <ul class="certs">
+                    <li><a href="https://drive.google.com/file/d/14gPpZJv_sIeTirq-BX69R-gRP6M-TEy1/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageSPR.png" alt="" width="44" height="44" loading="lazy"><span><strong>Spring (MVC, Boot), REST Controllers</strong><small>LearnQuest, Coursera, déc. 2024</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1MGr2zpPcIoNHSiY4LK_uLoTbQt_7hEFN/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imagesIBM.png" alt="" width="44" height="44" loading="lazy"><span><strong>Python for Data Science</strong><small>IBM, Coursera, avril 2024</small></span></a></li>
+                    <li><a href="https://drive.google.com/file/d/1oc8CC0LPeArgFlyfAu9ez6EqzsYN8Ysn/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imagesIBM.png" alt="" width="44" height="44" loading="lazy"><span><strong>Introduction au Big Data (Spark, Hadoop)</strong><small>IBM, Coursera, avril 2024</small></span></a></li>
+                </ul>
+            </div>
+            <div class="group">
+                <h3>Méthodes de travail</h3>
+                <ul class="certs">
+                    <li><a href="https://drive.google.com/file/d/1e3a8ADY59kVRqo26Hr-IHmg6q21Tw72i/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img src="images/imageP.png" alt="" width="44" height="44" loading="lazy"><span><strong>Préparation aux entretiens</strong><small>Coursera, févr. 2025</small></span></a></li>
+                    <li><a href="https://www.coursera.org/account/accomplishments/certificate/5GKXWX3DNCSW" target="_blank" rel="noopener noreferrer"><img src="images/imageJ.png" alt="" width="44" height="44" loading="lazy"><span><strong>Agile (Jira)</strong><small>Google, Coursera, oct. 2024</small></span></a></li>
+                </ul>
+            </div>
+            </div>
+        </section>
 
+        <section class="band" id="contact">
+            <h2>Parlons de votre projet ou de votre équipe</h2>
+            <p>Je suis basé à Agadir. Le plus simple est de m'écrire par e-mail.</p>
+            <ul class="contact">
+                <li><a href="mailto:medzainmed08@gmail.com"><span>E-mail</span>medzainmed08@gmail.com</a></li>
+                <li><a href="https://wa.me/212661241508?text=Bonjour,%20je%20souhaite%20vous%20contacter." target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><bdi dir="ltr">+212 661 241 508</bdi></a></li>
+                <li><a href="https://www.linkedin.com/in/𝑴𝒐𝒉𝒂𝒎𝒆𝒅-zain-4899a5191" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>Mohamed ZAIN</a></li>
+                <li><a href="https://github.com/MED-ZAIN" target="_blank" rel="noopener noreferrer"><span>GitHub</span>MED-ZAIN</a></li>
+            </ul>
+        </section>
+    </main>
 
-
-             <div class="certificate">
-                <img src="images/imageRED.png" alt="Oracle AI" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1zZKoO2i0N4gskvoNxwInpxifowm0jZjE/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certified Red Team Operations Management (CRTOM)<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Red Team Leaders</p>
-                    <p class="date">Decembre 31, 2025</p>
-                </div>
-            </div>
-
-            <div class="certificate">
-                <img src="images/oracle1.jpg" alt="Oracle AI" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/10D9Omhf_8soXfbLhT6DuZbmzwdwUeMXH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Oracle Cloud Infrastructure 2025 Certified Generative AI Professional <i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Oracle</p>
-                    <p class="date">Août 12, 2025</p>
-                </div>
-            </div>
-
-            <div class="certificate">
-                <img src="images/imageOO.png" alt="Git & GitHub" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1LZxCQbU6KpAnLLv0f7twsRGv0qQ1SK5o/view?usp=sharing" target="_blank" rel="noopener noreferrer">Git & GitHub pour Développeurs <i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Orange</p>
-                    <p class="date">Juillet 12, 2025</p>
-                </div>
-            </div>
-
-            <div class="certificate">
-                <img src="images/imageOO.png" alt="Git & GitHub" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1U2Pd-TsHnHxQTwUM4jUSaSTRep2-TPWn/view?usp=sharing" target="_blank" rel="noopener noreferrer">Kubernetes : Deploiement Automatise et Gestion d'Applications a Grande Echelle<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Orange</p>
-                    <p class="date">23 Juin, 2025</p>
-                </div>
-            </div>
-
-            <div class="certificate">
-                <img src="images/imageAWS.png" alt="AWS Cloud Practitioner" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/18pOph-zA5m2XsvdiAW-vly1ExPoDj-vy/view?usp=sharing" target="_blank" rel="noopener noreferrer">AWS Cloud Practitioner Essentials<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>AWS</p>
-                    <p class="date">Mars 3, 2025</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageG.png" alt="Google Cybersecurity" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/ENQHJD634MX4" target="_blank" rel="noopener noreferrer">Cybersécurité <i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Google-Coursera</p>
-                    <p class="date">Octobre 3, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageG.png" alt="Google Admin" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1q804dasIUHaDycXcK4on9dgTq7SFyrT1/view?usp=sharing" target="_blank" rel="noopener noreferrer">Administration Réseau <i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Google-Coursera</p>
-                    <p class="date">Mars 24, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageEC.png" alt="EC-Council Ethical Hacking" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/19rbJKYFvOAkGGCBHpj0h3vvUfr8-GG65/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ethical Hacking<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>EC-Council</p>
-                    <p class="date">Mai 3, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageEC.png" alt="EC-Council SQL Injection" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1XvGIMO2C6hHnkvcMkCDTR4mQhS2Rl8pp/view?usp=sharing" target="_blank" rel="noopener noreferrer">SQL Injection Attacks<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>EC-Council</p>
-                    <p class="date">Mars 28, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageJ.png" alt="Google Agile" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://www.coursera.org/account/accomplishments/certificate/5GKXWX3DNCSW" target="_blank" rel="noopener noreferrer">Agile (Jira)<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Google-Coursera</p>
-                    <p class="date">Octobre 3, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageP.png" alt="Wireshark" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1MA0vDnTgarzy70vir7Xs2Ohme_uNRO7I/view?usp=sharing" target="_blank" rel="noopener noreferrer">Wireshark<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Coursera-Network</p>
-                    <p class="date">Octobre 3, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageP.png" alt="Job Interview Prep" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1e3a8ADY59kVRqo26Hr-IHmg6q21Tw72i/view?usp=sharing" target="_blank" rel="noopener noreferrer">Préparation aux Entretiens<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Coursera-Network</p>
-                    <p class="date">Février 8, 2025</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageSC.png" alt="Cisco SOC" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://www.coursera.org/account/accomplishments/certificate/6VAMN7GTEAW5" target="_blank" rel="noopener noreferrer">SOC<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>Cisco-Coursera</p>
-                    <p class="date">Octobre 3, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imagesIBM.png" alt="IBM Python" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1MGr2zpPcIoNHSiY4LK_uLoTbQt_7hEFN/view?usp=sharing" target="_blank" rel="noopener noreferrer">Python for Data Science<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>IBM-Coursera</p>
-                    <p class="date">Avril 21, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imagesIBM.png" alt="IBM Big Data" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/1oc8CC0LPeArgFlyfAu9ez6EqzsYN8Ysn/view?usp=sharing" target="_blank" rel="noopener noreferrer">Introduction au Big Data (Spark, Hadoop)<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>IBM-Coursera</p>
-                    <p class="date">Avril 11, 2024</p>
-                </div>
-            </div>
-            <div class="certificate">
-                <img src="images/imageSPR.png" alt="Spring MVC" class="certificate-img">
-                <div class="certificate-info">
-                    <h3>
-                        <a href="https://drive.google.com/file/d/14gPpZJv_sIeTirq-BX69R-gRP6M-TEy1/view?usp=sharing" target="_blank" rel="noopener noreferrer">Spring (MVC, Boot), REST Controllers<i class="fas fa-external-link-alt"></i></a>
-                    </h3>
-                    <p>LearnQuest-Coursera</p>
-                    <p class="date">Décembre 18, 2024</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="visitor-counter">
-        <p>Visiteurs : <span id="visitor-count">0</span></p>
+    <footer class="foot band">
+        <p>Mohamed ZAIN, Agadir, Maroc</p>
     </footer>
-
-    <div class="cursor"></div>
+    <script src="langues.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

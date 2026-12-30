@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog, Mohamed ZAIN</title>
+    <meta name="description" content="Sujets à venir sur le blog de Mohamed ZAIN : cybersécurité, DevOps, intelligence artificielle et mathématiques.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b4f8a'/%3E%3Cpath d='M6 23V9l5 7 5-7v14M19 9h8l-8 14h8' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        /* Applique le thème choisi avant l'affichage, pour éviter un flash */
+        try { const t = localStorage.getItem('mz-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+</head>
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="nav">
+        <a class="brand" href="index.html">Mohamed ZAIN</a>
+        <nav id="menu" aria-label="Navigation principale">
+            <a href="index.html#recherche">Recherche et éducation</a>
+            <a href="index.html#parcours">Parcours</a>
+            <a href="index.html#projets">Projets</a>
+            <a href="index.html#formation">Formation</a>
+            <a href="index.html#competences">Compétences</a>
+            <a href="index.html#certificats">Certificats</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="blog.html" aria-current="page">Blog</a>
+        </nav>
+        <div class="outils">
+            <div class="lang">
+                <button id="langue" class="icon" type="button" aria-label="Langue" aria-expanded="false" aria-controls="langues">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c3 2.6 4.3 5.8 4.3 9.5s-1.3 6.9-4.3 9.5c-3-2.6-4.3-5.8-4.3-9.5S9 5.1 12 2.5zM3.2 8.8h17.6M3.2 15.2h17.6"/></g></svg>
+                </button>
+                <div id="langues">
+                    <button type="button" lang="fr" aria-pressed="true">Français</button>
+                    <button type="button" lang="en" aria-pressed="false">English</button>
+                    <button type="button" lang="es" aria-pressed="false">Español</button>
+                    <button type="button" lang="ar" aria-pressed="false">العربية</button>
+                </div>
+            </div>
+            <button id="theme" class="icon" type="button" aria-label="Changer de thème">
+                <svg class="lune" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.2A8.8 8.8 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7z"/></svg>
+                <svg class="soleil" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg>
+            </button>
+        </div>
+        <button id="burger" class="icon" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></g></svg>
+        </button>
+    </header>
+
+    <main id="contenu">
+        <section class="band page">
+            <h1>Blog</h1>
+            <p class="lead">Les articles sont à venir. Voici les sujets que je compte traiter.</p>
+            <!-- Quand un article est prêt, mettez un lien dans son titre :
+                 <h3><a href="articles/mon-article.html">Titre</a></h3> -->
+            <div class="groupes">
+            <div class="group">
+                <h2>Cybersécurité et SOC</h2>
+                <ul class="topics">
+                    <li><h3>Sécuriser un SIEM : configuration et bonnes pratiques</h3><p>Déployer et sécuriser un SIEM d'entreprise avec Security Onion et Splunk.</p></li>
+                    <li><h3>Techniques Red Team : exploitation et post-exploitation</h3><p>Les techniques MITRE ATT&amp;CK avec Metasploit et Caldera.</p></li>
+                    <li><h3>Configuration avancée de FortiGate : VPN et IPS</h3><p>Tunnels VPN IPSec et politiques IPS.</p></li>
+                    <li><h3>Détection d'intrusions avec Wireshark et Zeek</h3><p>Analyse de trafic et détection d'anomalies avec des outils open source.</p></li>
+                </ul>
+            </div>
+            <div class="group">
+                <h2>DevOps et DevSecOps</h2>
+                <ul class="topics">
+                    <li><h3>Pipeline CI/CD sécurisé avec Jenkins et Docker</h3><p>Des tests de sécurité intégrés à chaque étape du développement.</p></li>
+                    <li><h3>Orchestration Kubernetes : de la théorie à la production</h3><p>Déployer et gérer des applications à grande échelle avec Kubernetes et Helm.</p></li>
+                    <li><h3>Infrastructure as Code avec Terraform et Ansible</h3><p>Automatiser l'infrastructure cloud, avec versions et retours arrière.</p></li>
+                </ul>
+            </div>
+            <div class="group">
+                <h2>Intelligence artificielle</h2>
+                <ul class="topics">
+                    <li><h3>Détection d'anomalies réseau avec le machine learning</h3><p>Repérer les comportements anormaux dans le trafic.</p></li>
+                    <li><h3>GPT-4 et Ollama pour l'analyse de vulnérabilités</h3><p>Automatiser la recherche de failles de sécurité.</p></li>
+                    <li><h3>Réseaux de neurones pour la classification de malwares</h3><p>Un CNN pour détecter et classer les logiciels malveillants.</p></li>
+                </ul>
+            </div>
+            <div class="group">
+                <h2>Mathématiques</h2>
+                <ul class="topics">
+                    <li><h3>Algèbre linéaire pour le machine learning</h3><p>Matrices, vecteurs propres et transformations, avec des exemples en Python.</p></li>
+                    <li><h3>Calcul différentiel et intégral, niveau licence</h3><p>Limites, dérivées, intégrales et exercices corrigés.</p></li>
+                    <li><h3>Probabilités et statistiques pour la data science</h3><p>Variables aléatoires, distributions et tests statistiques.</p></li>
+                    <li><h3>Mathématiques du bac : exercices types et méthodes</h3><p>Chapitres, méthodes et exercices corrigés.</p></li>
+                </ul>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot band">
+        <p>Mohamed ZAIN, Agadir, Maroc</p>
+        <p><a href="index.html">Retour au portfolio</a></p>
+    </footer>
+    <script src="langues.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
