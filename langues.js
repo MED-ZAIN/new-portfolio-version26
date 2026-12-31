@@ -117,9 +117,10 @@ const TRADUCTIONS = {
 "Anglais": ["English", "Inglés", "الإنجليزية"],
 
 // Certificats
-"17 certificats, chacun avec son justificatif en ligne.": ["17 certificates, each with online proof.", "17 certificados, cada uno con su justificante en línea.", "17 شهادة، لكل منها إثبات على الإنترنت."],
+"18 certificats, chacun avec son justificatif en ligne.": ["18 certificates, each with online proof.", "18 certificados, cada uno con su justificante en línea.", "18 شهادة، لكل منها إثبات على الإنترنت."],
 "Cybersécurité et réseaux": ["Cybersecurity and networks", "Ciberseguridad y redes", "الأمن السيبراني والشبكات"],
 "Cybersécurité": ["Cybersecurity", "Ciberseguridad", "الأمن السيبراني"],
+"Analyste cybersécurité": ["Cybersecurity Analyst", "Analista de ciberseguridad", "محلل الأمن السيبراني"],
 "Administration réseau": ["Network administration", "Administración de redes", "إدارة الشبكات"],
 "Cloud, DevOps et IA": ["Cloud, DevOps and AI", "Nube, DevOps e IA", "السحابة وDevOps والذكاء الاصطناعي"],
 "Git et GitHub pour développeurs": ["Git and GitHub for developers", "Git y GitHub para desarrolladores", "Git و GitHub للمطورين"],
@@ -128,6 +129,7 @@ const TRADUCTIONS = {
 "Introduction au Big Data (Spark, Hadoop)": ["Introduction to Big Data (Spark, Hadoop)", "Introducción al Big Data (Spark, Hadoop)", "مدخل إلى البيانات الضخمة (Spark, Hadoop)"],
 "Méthodes de travail": ["Working methods", "Métodos de trabajo", "أساليب العمل"],
 "Préparation aux entretiens": ["Interview preparation", "Preparación de entrevistas", "التحضير لمقابلات العمل"],
+"avril 2026": ["April 2026", "abril 2026", "أبريل 2026"],
 "déc. 2025": ["Dec. 2025", "dic. 2025", "دجنبر 2025"],
 "oct. 2024": ["Oct. 2024", "oct. 2024", "أكتوبر 2024"],
 "mai 2024": ["May 2024", "mayo 2024", "ماي 2024"],
@@ -148,6 +150,8 @@ const TRADUCTIONS = {
 "Articles et conférences": ["Articles and conferences", "Artículos y conferencias", "المقالات والمؤتمرات"],
 "Articles scientifiques": ["Scientific articles", "Artículos científicos", "المقالات العلمية"],
 "Conférences": ["Conferences", "Conferencias", "المؤتمرات"],
+"1re Conférence internationale sur la recherche innovante en systèmes, applications intelligentes et informatique": ["The 1st International Conference on Innovative Research in Systems, Intelligent Applications and Computing", "1.ª Conferencia Internacional sobre Investigación Innovadora en Sistemas, Aplicaciones Inteligentes e Informática", "المؤتمر الدولي الأول حول البحث المبتكر في الأنظمة والتطبيقات الذكية والحوسبة"],
+"Agadir et en ligne, 11-12 déc. 2026": ["Agadir and online, Dec. 11-12, 2026", "Agadir y en línea, 11-12 dic. 2026", "أكادير وعن بُعد، 11 و12 دجنبر 2026"],
 "À venir.": ["Coming soon.", "Próximamente.", "قريبًا."],
 
 // Cours

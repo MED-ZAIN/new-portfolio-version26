@@ -264,6 +264,8 @@ main .band > p { max-width: 60ch; margin-bottom: 28px; }
     .sommaire { gap: 8px; }
     .sommaire a { padding-inline: 13px; }
     .sujets, #cours .cours { grid-template-columns: 1fr; gap: 28px; }
+    #publications .cours a { grid-template-columns: 1fr 18px; }
+    #publications .cours a > span { grid-row: 2; }
     .frise .ligne { grid-template-columns: 44px 1fr; gap: 0 16px; }
     .frise .ligne:not(:last-child)::before { inset-inline-start: 21px; }
     .frise .tuile { grid-area: 1 / 1 / span 2; }
