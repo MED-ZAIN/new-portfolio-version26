@@ -7,6 +7,7 @@ const TRADUCTIONS = {
 "Aller au contenu": ["Skip to content", "Ir al contenido", "انتقل إلى المحتوى"],
 "Navigation principale": ["Main navigation", "Navegación principal", "القائمة الرئيسية"],
 "Recherche et éducation": ["Research and education", "Investigación y educación", "البحث والتعليم"],
+"Publications": ["Publications", "Publicaciones", "المنشورات"],
 "Projets": ["Projects", "Proyectos", "المشاريع"],
 "Parcours": ["Background", "Trayectoria", "المسار"],
 "Compétences": ["Skills", "Competencias", "المهارات"],
@@ -27,8 +28,7 @@ const TRADUCTIONS = {
 "Étudiant PhD et ingénieur d'État en génie informatique, option génie logiciel": ["PhD student and State Engineer in computer engineering, software engineering track", "Estudiante de doctorado e ingeniero de Estado en informática, especialidad en ingeniería de software", "طالب دكتوراه ومهندس دولة في الهندسة المعلوماتية، تخصص هندسة البرمجيات"],
 "Je prépare actuellement un doctorat en blockchain et systèmes distribués. Je travaille également dans les domaines du DevOps, de la sécurité des réseaux, de la cybersécurité et des centres opérationnels de sécurité (SOC).": ["I am currently preparing a PhD in blockchain and distributed systems. I also work in DevOps, network security, cybersecurity and security operations centers (SOC).", "Actualmente preparo un doctorado en blockchain y sistemas distribuidos. También trabajo en los ámbitos de DevOps, la seguridad de redes, la ciberseguridad y los centros de operaciones de seguridad (SOC).", "أُعِدّ حاليًا أطروحة دكتوراه في البلوك تشين والأنظمة الموزعة. أعمل أيضًا في مجالات DevOps وأمن الشبكات والأمن السيبراني ومراكز عمليات الأمن (SOC)."],
 "Actuellement en recherche d'une opportunité professionnelle.": ["Currently looking for a professional opportunity.", "Actualmente en búsqueda de una oportunidad profesional.", "أبحث حاليًا عن فرصة مهنية."],
-"Me contacter": ["Contact me", "Contactarme", "تواصل معي"],
-"Voir mon CV (PDF)": ["View my CV (PDF, in French)", "Ver mi CV (PDF, en francés)", "سيرتي الذاتية (PDF بالفرنسية)"],
+"Voir mon CV (PDF)": ["View my CV (PDF)", "Ver mi CV (PDF)", "سيرتي الذاتية (PDF بالفرنسية)"],
 "Portrait de Mohamed ZAIN": ["Portrait of Mohamed ZAIN", "Retrato de Mohamed ZAIN", "صورة Mohamed ZAIN"],
 "16 ans": ["16 years", "16 años", "16 سنة"],
 "au sein des Forces Royales Air": ["in the Royal Moroccan Air Force", "en las Fuerzas Reales Aéreas de Marruecos", "في القوات الملكية الجوية"],
@@ -145,6 +145,12 @@ const TRADUCTIONS = {
 "Parlons de votre projet ou de votre équipe": ["Let's talk about your project or your team", "Hablemos de su proyecto o de su equipo", "لنتحدث عن مشروعك أو فريقك"],
 "Je suis basé à Agadir. Le plus simple est de m'écrire par e-mail.": ["I am based in Agadir. Email is the easiest way to reach me.", "Vivo en Agadir. Lo más sencillo es escribirme por correo.", "أقيم في أكادير. أسهل طريقة للتواصل معي هي البريد الإلكتروني."],
 
+// Articles et conférences
+"Articles et conférences": ["Articles and conferences", "Artículos y conferencias", "المقالات والمؤتمرات"],
+"Articles scientifiques": ["Scientific articles", "Artículos científicos", "المقالات العلمية"],
+"Conférences": ["Conferences", "Conferencias", "المؤتمرات"],
+"À venir.": ["Coming soon.", "Próximamente.", "قريبًا."],
+
 // Cours
 "Cours à télécharger": ["Courses to download", "Cursos para descargar", "دروس للتحميل"],
 "Mes cours et exercices de mathématiques et d'informatique, en PDF.": ["My mathematics and computer science courses and exercises, in PDF.", "Mis cursos y ejercicios de matemáticas e informática, en PDF.", "دروسي وتماريني في الرياضيات والمعلوميات، بصيغة PDF."],
@@ -190,6 +196,8 @@ const TRADUCTIONS = {
 };
 
 const LANGUES = ['fr', 'en', 'es', 'ar'];
+// Un CV par langue ; pas de version arabe, donc le CV français
+const CV = { fr: 'CV_MedZain_FR.pdf', en: 'CV_MedZain_AN.pdf', es: 'CV_MedZain_ESP.pdf', ar: 'CV_MedZain_FR.pdf' };
 let langue = 'fr';
 
 // Traduit un texte français dans la langue active
@@ -226,6 +234,7 @@ function t(fr) {
 
     const bouton = document.getElementById('langue');
     const liste = document.getElementById('langues');
+    const lienCv = document.getElementById('cv'); // absent de la page blog
     const ouvrir = (oui) => {
         liste.classList.toggle('open', oui);
         bouton.setAttribute('aria-expanded', oui);
@@ -235,6 +244,7 @@ function t(fr) {
         document.documentElement.lang = l;
         document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
         cibles.forEach((f) => f());
+        if (lienCv) lienCv.href = CV[l];
         for (const b of liste.children) b.setAttribute('aria-pressed', b.lang === l);
         document.dispatchEvent(new Event('langue'));
     };

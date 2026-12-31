@@ -21,7 +21,7 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); }
 });
 
-// Menu : le trait bleu suit le lien survolé, puis revient à la section affichée
+// Menu : la pastille suit le lien survolé, puis revient à la section affichée
 const barre = document.querySelector('.nav');
 let vise = null;
 function placerTrait() {
