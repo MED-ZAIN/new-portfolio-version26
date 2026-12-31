@@ -27,7 +27,7 @@ const TRADUCTIONS = {
 "Étudiant PhD en blockchain et systèmes distribués à l'Université Ibn Zohr, ingénieur d'État en génie informatique, option génie logiciel. 16 ans d'expérience au sein des Forces Royales Air. Agadir, Maroc.": ["PhD student in blockchain and distributed systems at Ibn Zohr University, State Engineer in computer engineering, software engineering track. 16 years of experience in the Royal Moroccan Air Force. Agadir, Morocco.", "Estudiante de doctorado en blockchain y sistemas distribuidos en la Universidad Ibn Zohr, ingeniero de Estado en informática, especialidad en ingeniería de software. 16 años de experiencia en las Fuerzas Reales Aéreas de Marruecos. Agadir, Marruecos.", "طالب دكتوراه في البلوك تشين والأنظمة الموزعة بجامعة ابن زهر، ومهندس دولة في الهندسة المعلوماتية، تخصص هندسة البرمجيات. 16 سنة من الخبرة في القوات الملكية الجوية. أكادير، المغرب."],
 "Étudiant PhD et ingénieur d'État en génie informatique, option génie logiciel": ["PhD student and State Engineer in computer engineering, software engineering track", "Estudiante de doctorado e ingeniero de Estado en informática, especialidad en ingeniería de software", "طالب دكتوراه ومهندس دولة في الهندسة المعلوماتية، تخصص هندسة البرمجيات"],
 "Je prépare actuellement un doctorat en blockchain et systèmes distribués. Je travaille également dans les domaines du DevOps, de la sécurité des réseaux, de la cybersécurité et des centres opérationnels de sécurité (SOC).": ["I am currently preparing a PhD in blockchain and distributed systems. I also work in DevOps, network security, cybersecurity and security operations centers (SOC).", "Actualmente preparo un doctorado en blockchain y sistemas distribuidos. También trabajo en los ámbitos de DevOps, la seguridad de redes, la ciberseguridad y los centros de operaciones de seguridad (SOC).", "أُعِدّ حاليًا أطروحة دكتوراه في البلوك تشين والأنظمة الموزعة. أعمل أيضًا في مجالات DevOps وأمن الشبكات والأمن السيبراني ومراكز عمليات الأمن (SOC)."],
-"Voir mon CV (PDF)": ["View my CV (PDF)", "Ver mi CV (PDF)", "سيرتي الذاتية (PDF بالفرنسية)"],
+"Voir mon CV (PDF)": ["View my CV (PDF)", "Ver mi CV (PDF)", "سيرتي الذاتية (PDF)"],
 "Portrait de Mohamed ZAIN": ["Portrait of Mohamed ZAIN", "Retrato de Mohamed ZAIN", "صورة Mohamed ZAIN"],
 "16 ans": ["16 years", "16 años", "16 سنة"],
 "au sein des Forces Royales Air": ["in the Royal Moroccan Air Force", "en las Fuerzas Reales Aéreas de Marruecos", "في القوات الملكية الجوية"],
@@ -199,8 +199,8 @@ const TRADUCTIONS = {
 };
 
 const LANGUES = ['fr', 'en', 'es', 'ar'];
-// Un CV par langue ; pas de version arabe, donc le CV français
-const CV = { fr: 'CV_MedZain_FR.pdf', en: 'CV_MedZain_AN.pdf', es: 'CV_MedZain_ESP.pdf', ar: 'CV_MedZain_FR.pdf' };
+// Un CV par langue
+const CV = { fr: 'CV_MedZain_FR.pdf', en: 'CV_MedZain_EN.pdf', es: 'CV_MedZain_ES.pdf', ar: 'CV_MedZain_AR.pdf' };
 let langue = 'fr';
 
 // Traduit un texte français dans la langue active
