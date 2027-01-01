@@ -17,6 +17,7 @@ function setMenu(open) {
 burger.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
 menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
 document.addEventListener('click', (e) => { if (!e.target.closest('.nav')) setMenu(false); });
+document.getElementById('langue').addEventListener('click', () => setMenu(false));
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); }
 });

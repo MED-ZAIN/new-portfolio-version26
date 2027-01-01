@@ -287,6 +287,8 @@ function t(fr) {
     const choisir = (l) => {
         langue = l;
         document.documentElement.lang = l;
+        document.getElementById('code-langue').textContent = l.toUpperCase();
+        document.getElementById('drapeau').className = 'drapeau ' + l;
         document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
         cibles.forEach((f) => f());
         if (lienCv) lienCv.href = CV[l];
