@@ -268,6 +268,9 @@ details.group[open] { padding-bottom: 16px; }
     /* Langue, thème et menu : trois boutons assortis */
     .outils { align-items: center; }
     #theme, #burger { position: relative; width: 34px; height: 34px; margin: 5px 3px; padding: 7px; border: 1px solid var(--line); border-radius: 9px; }
+    #langue { justify-content: center; width: 34px; margin-inline: 3px; padding: 0; }
+    #langue::after, #code-langue { display: none; }
+    #drapeau { width: 20px; height: 14px; }
     :is(#theme, #burger)::before { content: ""; position: absolute; inset: -6px -3px; }
     #theme svg, #burger svg { width: 18px; height: 18px; }
     :is(#langue, #theme, #burger):active { transform: scale(.94); }
@@ -320,12 +323,10 @@ details.group[open] { padding-bottom: 16px; }
 }
 @media (max-width: 370px) {
     .outils { padding-inline-start: 0; }
-    #langue { gap: 5px; padding: 0 7px; }
     .brand { font-size: .94rem; }
     #langues button { padding-inline: 9px; }
     #langues button[aria-pressed="true"]::after { margin-inline-end: 2px; }
     .choix { gap: 8px; }
-    #langue::after { display: none; }
 }
 /* Animations : seulement à l'écran et si l'appareil les accepte */
 @media screen and (prefers-reduced-motion: no-preference) {

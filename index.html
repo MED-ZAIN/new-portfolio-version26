@@ -18,7 +18,9 @@
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b4f8a'/%3E%3Cpath d='M6 23V9l5 7 5-7v14M19 9h8l-8 14h8' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
     <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css">
+    <!-- Après une modification de styles.css, langues.js ou script.js, changez le numéro ?v= (ici et en bas de page, sur index.html et blog.html) :
+         les visiteurs reçoivent ainsi la nouvelle version, et non celle gardée par leur navigateur. -->
+    <link rel="stylesheet" href="styles.css?v=20270101-1">
     <script>
         /* Applique le thème choisi avant l'affichage, pour éviter un flash */
         try { const t = localStorage.getItem('mz-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -554,7 +556,7 @@
         <p>Mohamed ZAIN, © 2027 Maroc</p>
         <p>v 2.3.30</p>
     </footer>
-    <script src="langues.js"></script>
-    <script src="script.js"></script>
+    <script src="langues.js?v=20270101-1"></script>
+    <script src="script.js?v=20270101-1"></script>
 </body>
 </html>
