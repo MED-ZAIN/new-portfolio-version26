@@ -63,9 +63,17 @@ if ('IntersectionObserver' in window) {
             observateur.unobserve(target);
         });
     }, { rootMargin: '0px 0px -40px' });
-    for (const el of document.querySelectorAll('.band .ligne, .carte, .certs li, .contact li, .sujets li')) {
+    for (const el of document.querySelectorAll('.band .ligne, .certs li, .contact li, .sujets li')) {
         if (el.getBoundingClientRect().top < innerHeight) continue;
         el.classList.add('revele', 'attente');
         observateur.observe(el);
     }
+}
+
+// E-mail et WhatsApp : l'adresse codée dans data-lien n'est rétablie qu'au moment du clic
+for (const a of document.querySelectorAll('a[data-lien]')) {
+    a.addEventListener('click', () => {
+        a.href = atob(a.dataset.lien);
+        setTimeout(() => a.setAttribute('href', '#contact'));
+    });
 }
