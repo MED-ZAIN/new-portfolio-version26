@@ -105,7 +105,7 @@ svg[hidden] { display: none; }
 .hero { display: grid; grid-template-columns: 1fr 220px; gap: 0 72px; align-items: center; padding-block: 40px 56px; }
 .hero > img { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; }
 .intro p { max-width: 60ch; margin-top: 16px; }
-.intro .titre { max-width: 46ch; margin-top: 8px; color: var(--blue); font-size: 1.15rem; font-weight: 600; line-height: 1.45; text-wrap: balance; }
+.intro .titre { max-width: 46ch; margin-top: 8px; color: var(--ink); font-size: 1.15rem; font-weight: 700; line-height: 1.45; text-wrap: balance; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 28px; }
 .btn { display: inline-flex; align-items: center; gap: 9px; padding: 9px 17px; border: 1px solid var(--blue); border-radius: 10px; background: var(--blue); color: var(--bg); font-weight: 600; text-decoration: none; transition: background .2s, border-color .2s; }
 .btn:hover { background: color-mix(in srgb, var(--blue) 86%, var(--ink)); }
@@ -267,7 +267,15 @@ details.group[open] { padding-bottom: 16px; }
     .hero > img { order: -1; width: 112px; height: 112px; margin-bottom: 24px; }
     .facts { flex-direction: column; gap: 20px; margin-top: 36px; }
     .contact, .domaines .ligne { grid-template-columns: 1fr; }
-    .familles > div, .frise .familles > div { grid-template-columns: 1fr; }
+    /* Outils en tableau : famille à gauche, outils à droite, un filet entre les lignes */
+    .familles { gap: 0; }
+    .familles > div, .frise .familles > div { grid-template-columns: 7.2rem 1fr; gap: 0 12px; padding-block: 8px; border-top: 1px solid var(--line); }
+    .frise .familles > div { grid-template-columns: 5.9rem 1fr; }
+    .familles dt { font-size: .84rem; line-height: 1.5; }
+    .familles .tags { gap: 5px 14px; }
+    .familles .tags li { gap: 6px; font-size: .86rem; line-height: 1.5; }
+    .domaines .ligne { padding-block: 20px; }
+    .domaines .ligne > dt { font-size: 1rem; }
     .certs a { grid-template-columns: 40px 1fr 18px; gap: 2px 16px; }
     .certs img, .certs a > .ic { grid-row: 1 / span 2; }
     .certs a > .ic { grid-column: 3; }
